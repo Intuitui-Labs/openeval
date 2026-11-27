@@ -1,5 +1,9 @@
 # OpenEval (`@intuitui-labs/openeval`)
 
+> [!NOTE]
+> **Repository Status: Stalled (2026-11-27)**  
+> Active development on this repository is paused indefinitely because the primary maintainer is unavailable (bus factor).
+
 [![CI](https://github.com/intuitui-labs/openeval/actions/workflows/ci.yml/badge.svg)](https://github.com/intuitui-labs/openeval/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@intuitui-labs/openeval?style=flat-square&color=blue)](https://www.npmjs.com/package/@intuitui-labs/openeval)
 [![TypeScript](https://img.shields.io/badge/TypeScript-7.0.2-blue.svg?style=flat-square)](https://www.typescriptlang.org/)
